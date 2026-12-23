@@ -1,0 +1,1 @@
+Validates m3u playlist entries referenced in gzipped git hook logs, supporting a -n dry-run flag and printing pass/fail summary counts.
