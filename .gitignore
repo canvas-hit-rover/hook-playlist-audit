@@ -1,0 +1,6 @@
+# local ignores - canvas-hit-rover
+__pycache__/
+.venv/
+*.pyc
+.direnv/
+dist/
